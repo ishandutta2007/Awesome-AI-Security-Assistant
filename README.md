@@ -95,6 +95,9 @@ Open-source projects offer self-hosted, air-gapped, and developer-centric buildi
 - **[AiSOC](https://github.com/beenuar/AiSOC)** [![Stars](https://img.shields.io/github/stars/beenuar/AiSOC?style=social)](https://github.com/beenuar/AiSOC/stargazers)  
   🤖 **Open-Source AI SOC Platform.** MIT-licensed self-hostable AI SOC with alert fusion, LLM-agent triage, MITRE ATT&CK mapping,ClickHouse event lake, Neo4j entity graphs, and an immutable decision ledger.
 
+- **[Vigil](https://github.com/Vigil-SOC/vigil)** [![Stars](https://img.shields.io/github/stars/Vigil-SOC/vigil?style=social)](https://github.com/Vigil-SOC/vigil/stargazers)  
+  🛡️ **Open-Source Agentic AI SOC.** Apache 2.0, self-hosted AI SOC with specialist agents for triage, investigation, threat hunting and response, Markdown workflows, MCP integrations, an append-only run ledger, and analyst approval before response actions. Runs on local or hosted models.
+
 - **[Allama](https://github.com/digitranslab/allama)** [![Stars](https://img.shields.io/github/stars/digitranslab/allama?style=social)](https://github.com/digitranslab/allama/stargazers)  
   ⚡ **Self-Hosted AI Security Automation & SOAR.** Visual drag-and-drop playbook builder, 80+ integrations (Splunk, Wazuh, CrowdStrike, Jira), WebAssembly sandbox execution, and local LLM support via Ollama.
 
